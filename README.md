@@ -27,7 +27,7 @@ End-to-end churn prediction system with a sklearn preprocessing pipeline, GridSe
 
 **Model:** Gradient Boosting
 
-🔗 **Live API:** https://customer-churn-api-latest.onrender.com/
+🔗 **Live API:** https://customer-churn-api-latest.onrender.com/docs 
 
 ---
 
