@@ -14,7 +14,7 @@ Currently exploring reliable AI systems, evaluation frameworks
 and scalable ML infrastructure.
 
 📍 India | Open to AI/ML, GenAI and MLOps internships
-📍 India · 📧 ritiksharma0835@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/ritiksharma-zzz0835) · 🐙 [GitHub](https://github.com/Ritik0835)
+📍 India · 📧 ritiksharma0835@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/ritik-sharma-zzz0835) · 🐙 [GitHub](https://github.com/Ritik0835)
 
 </div>
 
