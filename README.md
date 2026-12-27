@@ -2,32 +2,95 @@
 
 # Ritik Sharma
 
-### AI/ML Engineer
+### AI/ML Engineer | GenAI · RAG · MLOps
 
-Final-year BTech CSE student. I build ML systems from data to deployed API: validated pipelines, tracked experiments, quality-gated models, and live endpoints.
+Final-year B.Tech Computer Science student building end-to-end
+machine learning and LLM applications.
 
+I work on retrieval-augmented generation, LLM evaluation,
+deep learning, model serving and automated deployment.
+
+Currently exploring reliable AI systems, evaluation frameworks
+and scalable ML infrastructure.
+
+📍 India | Open to AI/ML, GenAI and MLOps internships
 📍 India · 📧 ritiksharma0835@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/ritiksharma-zzz0835) · 🐙 [GitHub](https://github.com/Ritik0835)
 
 </div>
 
 ---
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
 
-**[customer-churn-mlops](https://github.com/Ritik0835/customer-churn-mlops)**
-End-to-end churn prediction system with a sklearn preprocessing pipeline, GridSearchCV tuning, MLflow experiment tracking, a quality gate (minimum F1 and ROC-AUC), a FastAPI service, Docker, GitHub Actions CI/CD, deployment on Render, and drift monitoring.
+### 01. [FastAPI Docs Assistant](https://github.com/Ritik0835/fastapi-docs-rag)
 
-| Metric (held-out test set) | Value |
-|---|---|
-| ROC-AUC | 0.8457 |
-| F1 | 0.6275 |
-| Precision | 0.5360 |
-| Recall | 0.7567 |
-| Accuracy | 0.7615 |
+A retrieval-augmented generation (RAG) assistant that answers
+FastAPI questions with citations to official documentation.
 
-**Model:** Gradient Boosting
+- Hybrid retrieval using BM25 and dense embeddings with RRF.
+- Cross-encoder reranking and abstention for unsupported queries.
+- Evaluated retrieval performance on 165 development questions.
+- Served through FastAPI with Docker and deployed on AWS.
 
-🔗 **Live API:** https://customer-churn-api-latest.onrender.com/docs 
+**Tech Stack:** Python · FastAPI · RAG · BM25 · Transformers · Docker · AWS
+
+[View Repository](https://github.com/Ritik0835/fastapi-docs-rag)
+
+---
+
+### 02. [LLM Evaluation Platform](https://github.com/Ritik0835/llm-eval-platform)
+
+A regression-testing platform for measuring the impact of
+prompt, model and retrieval changes on LLM applications.
+
+- Versioned evaluation suite with 100 test cases across 5 categories.
+- Separate tuning and holdout sets for reliable evaluation.
+- Automated evaluation runner with repeatable executions.
+- Rule-based scoring and raw response tracking.
+
+**Tech Stack:** Python · LLM Evaluation · Automated Testing · RAG
+
+🚧 In development
+
+[View Repository](https://github.com/Ritik0835/llm-eval-platform)
+
+---
+
+### 03. [Customer Churn MLOps](https://github.com/Ritik0835/customer-churn-mlops)
+
+End-to-end machine learning pipeline for telecom customer
+churn prediction with automated deployment and monitoring.
+
+- Gradient Boosting with preprocessing and threshold tuning.
+- MLflow experiment tracking and model quality gates.
+- Authenticated FastAPI service with Docker and GitHub Actions.
+- Automated CI/CD deployment and PSI-based drift monitoring.
+
+| ROC-AUC | F1 Score | Recall | Accuracy |
+|---------|----------|--------|----------|
+| 0.8457 | 0.6275 | 0.7567 | 0.7615 |
+
+**Tech Stack:** Scikit-learn · MLflow · FastAPI · Docker · GitHub Actions
+
+[View Repository](https://github.com/Ritik0835/customer-churn-mlops) ·
+[Live API](https://customer-churn-api-latest.onrender.com/docs)
+
+---
+
+### 04. [ShopSense-DL](https://github.com/Ritik0835/shopsense-dl)
+
+Four deep learning microservices deployed on a local
+Kubernetes cluster behind a unified NGINX Ingress.
+
+- ResNet18 for image classification.
+- CLIP for zero-shot classification and car recognition.
+- RNN and LSTM for synthetic sales forecasting.
+- Fine-tuned DistilBERT for sentiment classification.
+- Dockerized services with a unified web interface.
+
+**Tech Stack:** PyTorch · Transformers · FastAPI · Docker · Kubernetes · NGINX
+
+[View Repository](https://github.com/Ritik0835/shopsense-dl)
 
 ---
 
