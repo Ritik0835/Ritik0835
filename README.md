@@ -35,7 +35,7 @@ FastAPI questions with citations to official documentation.
 **Tech Stack:** Python · FastAPI · RAG · BM25 · Transformers · Docker · AWS
 
 [View Repository](https://github.com/Ritik0835/fastapi-docs-rag)
-
+[🚀 Live Demo](http://3.80.73.134:8000/docs)
 ---
 
 ### 02. [LLM Evaluation Platform](https://github.com/Ritik0835/llm-eval-platform)
