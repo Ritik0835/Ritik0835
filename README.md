@@ -20,77 +20,62 @@ and scalable ML infrastructure.
 
 ---
 
-## 🚀 Featured Projects
+## ✦ FEATURED WORK
 
-### 01. [FastAPI Docs Assistant](https://github.com/Ritik0835/fastapi-docs-rag)
-
-A retrieval-augmented generation (RAG) assistant that answers
-FastAPI questions with citations to official documentation.
-
-- Hybrid retrieval using BM25 and dense embeddings with RRF.
-- Cross-encoder reranking and abstention for unsupported queries.
-- Evaluated retrieval performance on 165 development questions.
-- Served through FastAPI with Docker and deployed on AWS.
-
-**Tech Stack:** Python · FastAPI · RAG · BM25 · Transformers · Docker · AWS
-
-[View Repository](https://github.com/Ritik0835/fastapi-docs-rag)
-[🚀 Live Demo](http://3.80.73.134:8000/docs)
----
-
-### 02. [LLM Evaluation Platform](https://github.com/Ritik0835/llm-eval-platform)
-
-A regression-testing platform for measuring the impact of
-prompt, model and retrieval changes on LLM applications.
-
-- Versioned evaluation suite with 100 test cases across 5 categories.
-- Separate tuning and holdout sets for reliable evaluation.
-- Automated evaluation runner with repeatable executions.
-- Rule-based scoring and raw response tracking.
-
-**Tech Stack:** Python · LLM Evaluation · Automated Testing · RAG
-
-🚧 In development
-
-[View Repository](https://github.com/Ritik0835/llm-eval-platform)
-
----
-
-### 03. [Customer Churn MLOps](https://github.com/Ritik0835/customer-churn-mlops)
-
-End-to-end machine learning pipeline for telecom customer
-churn prediction with automated deployment and monitoring.
-
-- Gradient Boosting with preprocessing and threshold tuning.
-- MLflow experiment tracking and model quality gates.
-- Authenticated FastAPI service with Docker and GitHub Actions.
-- Automated CI/CD deployment and PSI-based drift monitoring.
-
-| ROC-AUC | F1 Score | Recall | Accuracy |
-|---------|----------|--------|----------|
-| 0.8457 | 0.6275 | 0.7567 | 0.7615 |
-
-**Tech Stack:** Scikit-learn · MLflow · FastAPI · Docker · GitHub Actions
-
-[View Repository](https://github.com/Ritik0835/customer-churn-mlops) ·
-[Live API](https://customer-churn-api-latest.onrender.com/docs)
-
----
-
-### 04. [ShopSense-DL](https://github.com/Ritik0835/shopsense-dl)
-
-Four deep learning microservices deployed on a local
-Kubernetes cluster behind a unified NGINX Ingress.
-
-- ResNet18 for image classification.
-- CLIP for zero-shot classification and car recognition.
-- RNN and LSTM for synthetic sales forecasting.
-- Fine-tuned DistilBERT for sentiment classification.
-- Dockerized services with a unified web interface.
-
-**Tech Stack:** PyTorch · Transformers · FastAPI · Docker · Kubernetes · NGINX
-
-[View Repository](https://github.com/Ritik0835/shopsense-dl)
+<table>
+<tr>
+<td width="50%" valign="top">
+<img alt="RAG · DEVELOPER TOOLS" src="https://img.shields.io/badge/RAG%20%C2%B7%20DEVELOPER%20TOOLS-B45309?style=flat-square">
+<h3><a href="https://github.com/Ritik0835/fastapi-docs-rag">FastAPI Docs Assistant</a></h3>
+<em>Answers FastAPI questions with citations.</em>
+<ul>
+  <li>Combines keyword and vector search</li>
+  <li>Reranks passages before answering</li>
+  <li>Declines unsupported questions</li>
+  <li>Tested on 165 development questions</li>
+</ul>
+<img alt="BM25" src="https://img.shields.io/badge/BM25-B45309?style=flat-square"> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-B45309?style=flat-square"> <img alt="Docker" src="https://img.shields.io/badge/Docker-B45309?style=flat-square"> <img alt="AWS" src="https://img.shields.io/badge/AWS-B45309?style=flat-square">
+</td>
+<td width="50%" valign="top">
+<img alt="LLM EVALUATION · IN PROGRESS" src="https://img.shields.io/badge/LLM%20EVALUATION%20%C2%B7%20IN%20PROGRESS-C43B65?style=flat-square">
+<h3><a href="https://github.com/Ritik0835/llm-eval-platform">LLM Evaluation Platform</a></h3>
+<em>Checks whether LLM changes hurt quality.</em>
+<ul>
+  <li>100 test cases across five categories</li>
+  <li>Repeats runs to measure variation</li>
+  <li>Stores responses and scores in SQLite</li>
+  <li>Caught a citation regression in CI</li>
+</ul>
+<img alt="Python" src="https://img.shields.io/badge/Python-C43B65?style=flat-square"> <img alt="SQLite" src="https://img.shields.io/badge/SQLite-C43B65?style=flat-square"> <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-C43B65?style=flat-square">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img alt="MLOPS · TELECOM" src="https://img.shields.io/badge/MLOPS%20%C2%B7%20TELECOM-6255C5?style=flat-square">
+<h3><a href="https://github.com/Ritik0835/customer-churn-mlops">Customer Churn MLOps</a></h3>
+<em>Predicts who may leave. <a href="https://customer-churn-api-latest.onrender.com/docs">Try the API</a></em>
+<ul>
+  <li>Gradient boosting with threshold tuning</li>
+  <li>ROC-AUC of 0.8457 and 75.7% recall</li>
+  <li>Checks model quality before deployment</li>
+  <li>Tracks data drift with PSI</li>
+</ul>
+<img alt="MLflow" src="https://img.shields.io/badge/MLflow-6255C5?style=flat-square"> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-6255C5?style=flat-square"> <img alt="Docker" src="https://img.shields.io/badge/Docker-6255C5?style=flat-square">
+</td>
+<td width="50%" valign="top">
+<img alt="DEEP LEARNING · RETAIL" src="https://img.shields.io/badge/DEEP%20LEARNING%20%C2%B7%20RETAIL-087F67?style=flat-square">
+<h3><a href="https://github.com/Ritik0835/shopsense-dl">ShopSense-DL</a></h3>
+<em>Brings four retail tools into one dashboard.</em>
+<ul>
+  <li>Compares forecasts with UK retail sales</li>
+  <li>Analyzes batches of product reviews</li>
+  <li>Recognizes objects and compares cars</li>
+  <li><a href="https://github.com/Ritik0835/shopsense-dl#demo">Watch the two-minute demo</a></li>
+</ul>
+<img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-087F67?style=flat-square"> <img alt="CLIP" src="https://img.shields.io/badge/CLIP-087F67?style=flat-square"> <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-087F67?style=flat-square">
+</td>
+</tr>
+</table>
 
 ---
 
@@ -142,18 +127,6 @@ Kubernetes cluster behind a unified NGINX Ingress.
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Ritik0835&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="165" />
-<img src="https://streak-stats.demolab.com/?user=Ritik0835&theme=tokyonight&hide_border=true" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ritik0835&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-
-</div>
 
 ---
 
