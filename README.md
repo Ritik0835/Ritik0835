@@ -27,6 +27,7 @@ and scalable ML infrastructure.
 <td width="50%" valign="top">
 <img alt="RAG · DEVELOPER TOOLS" src="https://img.shields.io/badge/RAG%20%C2%B7%20DEVELOPER%20TOOLS-B45309?style=flat-square">
 <h3><a href="https://github.com/Ritik0835/fastapi-docs-rag">FastAPI Docs Assistant</a></h3>
+<a href="https://github.com/Ritik0835/fastapi-docs-rag"><img width="100%" src="assets/project-1.svg" alt="Search · Rerank · Cite"></a>
 <em>Answers FastAPI questions with citations.</em>
 <ul>
   <li>Combines keyword and vector search</li>
@@ -39,6 +40,7 @@ and scalable ML infrastructure.
 <td width="50%" valign="top">
 <img alt="LLM EVALUATION · IN PROGRESS" src="https://img.shields.io/badge/LLM%20EVALUATION%20%C2%B7%20IN%20PROGRESS-C43B65?style=flat-square">
 <h3><a href="https://github.com/Ritik0835/llm-eval-platform">LLM Evaluation Platform</a></h3>
+<a href="https://github.com/Ritik0835/llm-eval-platform"><img width="100%" src="assets/project-2.svg" alt="Run · Score · Compare"></a>
 <em>Checks whether LLM changes hurt quality.</em>
 <ul>
   <li>100 test cases across five categories</li>
@@ -53,6 +55,7 @@ and scalable ML infrastructure.
 <td width="50%" valign="top">
 <img alt="MLOPS · TELECOM" src="https://img.shields.io/badge/MLOPS%20%C2%B7%20TELECOM-6255C5?style=flat-square">
 <h3><a href="https://github.com/Ritik0835/customer-churn-mlops">Customer Churn MLOps</a></h3>
+<a href="https://github.com/Ritik0835/customer-churn-mlops"><img width="100%" src="assets/project-3.svg" alt="Train · Validate · Deploy"></a>
 <em>Predicts who may leave. <a href="https://customer-churn-api-latest.onrender.com/docs">Try the API</a></em>
 <ul>
   <li>Gradient boosting with threshold tuning</li>
@@ -65,6 +68,7 @@ and scalable ML infrastructure.
 <td width="50%" valign="top">
 <img alt="DEEP LEARNING · RETAIL" src="https://img.shields.io/badge/DEEP%20LEARNING%20%C2%B7%20RETAIL-087F67?style=flat-square">
 <h3><a href="https://github.com/Ritik0835/shopsense-dl">ShopSense-DL</a></h3>
+<a href="https://github.com/Ritik0835/shopsense-dl"><img width="100%" src="assets/project-4.svg" alt="Sales · Reviews · Vision"></a>
 <em>Brings four retail tools into one dashboard.</em>
 <ul>
   <li>Compares forecasts with UK retail sales</li>
@@ -135,3 +139,4 @@ and scalable ML infrastructure.
 📫 Open to AI/ML Engineer and Data Analyst internships and roles.
 
 </div>
+
